@@ -25,17 +25,6 @@ const PASCOM_EVENTOS = [
   {
     "id": 1,
     "titulo": "Festa de Acolhimento - Dia de Cristo Rei",
-    "data": "2026-11-21",
-    "horaInicio": "Todo o dia",
-    "horaFim": "",
-    "categoria": "catequese",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "S. Tiago",
-    "cartaz": null
-  },
-  {
-    "id": 2,
-    "titulo": "Festa de Acolhimento - Dia de Cristo Rei",
     "data": "2026-11-22",
     "horaInicio": "Todo o dia",
     "horaFim": "",
@@ -45,7 +34,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 3,
+    "id": 2,
     "titulo": "20º Aniversário da Dedicação da Igreja",
     "data": "2026-11-22",
     "horaInicio": "11:30",
@@ -53,10 +42,10 @@ const PASCOM_EVENTOS = [
     "categoria": "festa",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
-    "cartaz": "assets/img/agenda/evento-3.png"
+    "cartaz": "assets/img/agenda/evento-2.png"
   },
   {
-    "id": 4,
+    "id": 3,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-11-23",
     "horaInicio": "17:40",
@@ -67,7 +56,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 5,
+    "id": 4,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2026-11-23",
     "horaInicio": "18:15",
@@ -78,11 +67,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 6,
+    "id": 5,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-11-24",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 6,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2026-11-24",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -90,10 +90,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 7,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-11-24",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-11-25",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -101,10 +101,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 8,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-11-25",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -112,10 +112,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 9,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-11-25",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2026-11-26",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -123,10 +123,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 10,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-11-26",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -134,10 +134,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 11,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-11-26",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-11-27",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -145,10 +145,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 12,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-11-27",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -156,17 +156,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 13,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-11-27",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 14,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2026-11-28",
     "horaInicio": "19:00",
@@ -174,10 +163,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-14.png"
+    "cartaz": "assets/img/agenda/evento-13.png"
   },
   {
-    "id": 15,
+    "id": 14,
     "titulo": "Abertura do Ano Pastoral",
     "data": "2026-11-29",
     "horaInicio": "16:00",
@@ -185,10 +174,10 @@ const PASCOM_EVENTOS = [
     "categoria": "comunidade",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
-    "cartaz": "assets/img/agenda/evento-15.jpg"
+    "cartaz": "assets/img/agenda/evento-14.jpg"
   },
   {
-    "id": 16,
+    "id": 15,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-11-30",
     "horaInicio": "17:40",
@@ -199,7 +188,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 17,
+    "id": 16,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2026-11-30",
     "horaInicio": "18:15",
@@ -210,11 +199,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 18,
+    "id": 17,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-12-01",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 18,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2026-12-01",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -222,17 +222,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 19,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 20,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2026-12-02",
     "horaInicio": "09:00",
@@ -243,7 +232,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 21,
+    "id": 20,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-02",
     "horaInicio": "17:40",
@@ -254,7 +243,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 22,
+    "id": 21,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-12-03",
     "horaInicio": "09:00",
@@ -265,7 +254,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 23,
+    "id": 22,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-03",
     "horaInicio": "17:40",
@@ -276,7 +265,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 24,
+    "id": 23,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2026-12-04",
     "horaInicio": "09:00",
@@ -287,7 +276,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 25,
+    "id": 24,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-04",
     "horaInicio": "17:40",
@@ -298,7 +287,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 26,
+    "id": 25,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2026-12-05",
     "horaInicio": "19:00",
@@ -306,10 +295,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-26.png"
+    "cartaz": "assets/img/agenda/evento-25.png"
   },
   {
-    "id": 27,
+    "id": 26,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-07",
     "horaInicio": "17:40",
@@ -320,7 +309,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 28,
+    "id": 27,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2026-12-07",
     "horaInicio": "18:15",
@@ -331,7 +320,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 29,
+    "id": 28,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-12-08",
     "horaInicio": "09:00",
@@ -342,7 +331,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 30,
+    "id": 29,
     "titulo": "Festa de Natal",
     "data": "2026-12-08",
     "horaInicio": "16:00",
@@ -353,7 +342,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 31,
+    "id": 30,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-08",
     "horaInicio": "17:40",
@@ -364,11 +353,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 32,
+    "id": 31,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2026-12-09",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 32,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2026-12-09",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -376,10 +376,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 33,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2026-12-10",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -387,10 +387,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 34,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-10",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -398,10 +398,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 35,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-10",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-12-11",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -409,10 +409,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 36,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-11",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -420,17 +420,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 37,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-11",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 38,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2026-12-12",
     "horaInicio": "19:00",
@@ -438,10 +427,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-38.png"
+    "cartaz": "assets/img/agenda/evento-37.png"
   },
   {
-    "id": 39,
+    "id": 38,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-14",
     "horaInicio": "17:40",
@@ -452,7 +441,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 40,
+    "id": 39,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2026-12-14",
     "horaInicio": "18:15",
@@ -463,11 +452,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 41,
+    "id": 40,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-12-15",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 41,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2026-12-15",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -475,10 +475,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 42,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-15",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-12-16",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -486,10 +486,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 43,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-16",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -497,10 +497,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 44,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-16",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2026-12-17",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -508,10 +508,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 45,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-17",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -519,10 +519,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 46,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-17",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-12-18",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -530,10 +530,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 47,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-18",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -541,17 +541,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 48,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-18",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 49,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2026-12-19",
     "horaInicio": "19:00",
@@ -559,10 +548,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-49.png"
+    "cartaz": "assets/img/agenda/evento-48.png"
   },
   {
-    "id": 50,
+    "id": 49,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-21",
     "horaInicio": "17:40",
@@ -573,7 +562,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 51,
+    "id": 50,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2026-12-21",
     "horaInicio": "18:15",
@@ -584,11 +573,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 52,
+    "id": 51,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-12-22",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 52,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2026-12-22",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -596,10 +596,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 53,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-22",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-12-23",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -607,10 +607,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 54,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-23",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -618,10 +618,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 55,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-23",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2026-12-24",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -629,10 +629,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 56,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-24",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -640,10 +640,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 57,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-24",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-12-25",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -651,10 +651,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 58,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-25",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -662,17 +662,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 59,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-25",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 60,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2026-12-26",
     "horaInicio": "19:00",
@@ -680,10 +669,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-60.png"
+    "cartaz": "assets/img/agenda/evento-59.png"
   },
   {
-    "id": 61,
+    "id": 60,
     "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-28",
     "horaInicio": "17:40",
@@ -694,7 +683,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 62,
+    "id": 61,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2026-12-28",
     "horaInicio": "18:15",
@@ -705,11 +694,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 63,
+    "id": 62,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2026-12-29",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 63,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2026-12-29",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -717,10 +717,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 64,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-29",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2026-12-30",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -728,10 +728,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 65,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-30",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -739,10 +739,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 66,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-30",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2026-12-31",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -750,10 +750,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 67,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2026-12-31",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -761,10 +761,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 68,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2026-12-31",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-01-01",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -772,10 +772,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 69,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-01",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -783,17 +783,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 70,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 71,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-01-02",
     "horaInicio": "19:00",
@@ -801,10 +790,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-71.png"
+    "cartaz": "assets/img/agenda/evento-70.png"
   },
   {
-    "id": 72,
+    "id": 71,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-04",
     "horaInicio": "17:40",
@@ -815,7 +804,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 73,
+    "id": 72,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-01-04",
     "horaInicio": "18:15",
@@ -826,11 +815,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 74,
+    "id": 73,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-01-05",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 74,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-01-05",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -838,10 +838,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 75,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-05",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-01-06",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -849,10 +849,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 76,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-06",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -860,10 +860,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 77,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-06",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-01-07",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -871,10 +871,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 78,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-07",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -882,10 +882,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 79,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-07",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-01-08",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -893,10 +893,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 80,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-08",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -904,17 +904,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 81,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-08",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 82,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-01-09",
     "horaInicio": "19:00",
@@ -922,10 +911,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-82.png"
+    "cartaz": "assets/img/agenda/evento-81.png"
   },
   {
-    "id": 83,
+    "id": 82,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-11",
     "horaInicio": "17:40",
@@ -936,7 +925,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 84,
+    "id": 83,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-01-11",
     "horaInicio": "18:15",
@@ -947,11 +936,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 85,
+    "id": 84,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-01-12",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 85,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-01-12",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -959,17 +959,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 86,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-12",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 87,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-01-13",
     "horaInicio": "09:00",
@@ -980,7 +969,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 88,
+    "id": 87,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-13",
     "horaInicio": "17:40",
@@ -991,7 +980,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 89,
+    "id": 88,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-01-14",
     "horaInicio": "09:00",
@@ -1002,7 +991,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 90,
+    "id": 89,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-14",
     "horaInicio": "17:40",
@@ -1013,7 +1002,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 91,
+    "id": 90,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-01-15",
     "horaInicio": "09:00",
@@ -1024,7 +1013,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 92,
+    "id": 91,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-15",
     "horaInicio": "17:40",
@@ -1035,7 +1024,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 93,
+    "id": 92,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-01-16",
     "horaInicio": "19:00",
@@ -1043,10 +1032,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-93.png"
+    "cartaz": "assets/img/agenda/evento-92.png"
   },
   {
-    "id": 94,
+    "id": 93,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-18",
     "horaInicio": "17:40",
@@ -1057,7 +1046,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 95,
+    "id": 94,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-01-18",
     "horaInicio": "18:15",
@@ -1068,11 +1057,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 96,
+    "id": 95,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-01-19",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 96,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-01-19",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1080,17 +1080,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 97,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-19",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 98,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-01-20",
     "horaInicio": "09:00",
@@ -1101,7 +1090,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 99,
+    "id": 98,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-20",
     "horaInicio": "17:40",
@@ -1112,7 +1101,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 100,
+    "id": 99,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-01-21",
     "horaInicio": "09:00",
@@ -1123,7 +1112,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 101,
+    "id": 100,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-21",
     "horaInicio": "17:40",
@@ -1134,7 +1123,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 102,
+    "id": 101,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-01-22",
     "horaInicio": "09:00",
@@ -1145,7 +1134,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 103,
+    "id": 102,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-22",
     "horaInicio": "17:40",
@@ -1156,7 +1145,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 104,
+    "id": 103,
     "titulo": "Festa da Palavra - Domingo da Palavra",
     "data": "2027-01-23",
     "horaInicio": "Todo o dia",
@@ -1167,7 +1156,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 105,
+    "id": 104,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-01-23",
     "horaInicio": "19:00",
@@ -1175,10 +1164,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-105.png"
+    "cartaz": "assets/img/agenda/evento-104.png"
   },
   {
-    "id": 106,
+    "id": 105,
     "titulo": "Festa da Palavra - Domingo da Palavra",
     "data": "2027-01-24",
     "horaInicio": "Todo o dia",
@@ -1189,7 +1178,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 107,
+    "id": 106,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-25",
     "horaInicio": "17:40",
@@ -1200,7 +1189,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 108,
+    "id": 107,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-01-25",
     "horaInicio": "18:15",
@@ -1211,11 +1200,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 109,
+    "id": 108,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-01-26",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 109,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-01-26",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1223,10 +1223,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 110,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-26",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-01-27",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1234,10 +1234,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 111,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-27",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1245,10 +1245,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 112,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-27",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-01-28",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1256,10 +1256,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 113,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-28",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1267,10 +1267,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 114,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-28",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-01-29",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1278,10 +1278,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 115,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-01-29",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1289,17 +1289,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 116,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-01-29",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 117,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-01-30",
     "horaInicio": "19:00",
@@ -1307,10 +1296,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-117.png"
+    "cartaz": "assets/img/agenda/evento-116.png"
   },
   {
-    "id": 118,
+    "id": 117,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-01",
     "horaInicio": "17:40",
@@ -1321,7 +1310,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 119,
+    "id": 118,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-02-01",
     "horaInicio": "18:15",
@@ -1332,11 +1321,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 120,
+    "id": 119,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-02-02",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 120,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-02-02",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1344,10 +1344,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 121,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-02",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-02-03",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1355,10 +1355,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 122,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-03",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1366,10 +1366,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 123,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-03",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-02-04",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1377,10 +1377,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 124,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-04",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1388,10 +1388,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 125,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-04",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-02-05",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1399,10 +1399,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 126,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-05",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1410,17 +1410,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 127,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-05",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 128,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-02-06",
     "horaInicio": "19:00",
@@ -1428,10 +1417,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-128.png"
+    "cartaz": "assets/img/agenda/evento-127.png"
   },
   {
-    "id": 129,
+    "id": 128,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-08",
     "horaInicio": "17:40",
@@ -1442,7 +1431,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 130,
+    "id": 129,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-02-08",
     "horaInicio": "18:15",
@@ -1453,11 +1442,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 131,
+    "id": 130,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-02-09",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 131,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-02-09",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1465,10 +1465,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 132,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-02-10",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1476,10 +1476,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 133,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-10",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1487,10 +1487,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 134,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-10",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-02-11",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1498,10 +1498,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 135,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-11",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1509,10 +1509,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 136,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-11",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-02-12",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1520,10 +1520,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 137,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-12",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1531,17 +1531,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 138,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-12",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 139,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-02-13",
     "horaInicio": "19:00",
@@ -1549,10 +1538,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-139.png"
+    "cartaz": "assets/img/agenda/evento-138.png"
   },
   {
-    "id": 140,
+    "id": 139,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-15",
     "horaInicio": "17:40",
@@ -1563,7 +1552,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 141,
+    "id": 140,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-02-15",
     "horaInicio": "18:15",
@@ -1574,11 +1563,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 142,
+    "id": 141,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-02-16",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 142,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-02-16",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1586,10 +1586,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 143,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-16",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-02-17",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1597,10 +1597,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 144,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-17",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1608,10 +1608,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 145,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-17",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-02-18",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1619,10 +1619,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 146,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-18",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1630,10 +1630,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 147,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-18",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-02-19",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1641,10 +1641,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 148,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-19",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1652,17 +1652,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 149,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-19",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 150,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-02-20",
     "horaInicio": "19:00",
@@ -1670,10 +1659,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-150.png"
+    "cartaz": "assets/img/agenda/evento-149.png"
   },
   {
-    "id": 151,
+    "id": 150,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-22",
     "horaInicio": "17:40",
@@ -1684,7 +1673,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 152,
+    "id": 151,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-02-22",
     "horaInicio": "18:15",
@@ -1695,11 +1684,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 153,
+    "id": 152,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-02-23",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 153,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-02-23",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1707,17 +1707,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 154,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-02-23",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 155,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-02-24",
     "horaInicio": "09:00",
@@ -1728,7 +1717,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 156,
+    "id": 155,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-24",
     "horaInicio": "17:40",
@@ -1739,7 +1728,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 157,
+    "id": 156,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-02-25",
     "horaInicio": "09:00",
@@ -1750,7 +1739,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 158,
+    "id": 157,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-25",
     "horaInicio": "17:40",
@@ -1761,7 +1750,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 159,
+    "id": 158,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-02-26",
     "horaInicio": "09:00",
@@ -1772,7 +1761,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 160,
+    "id": 159,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-02-26",
     "horaInicio": "17:40",
@@ -1783,7 +1772,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 161,
+    "id": 160,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-02-27",
     "horaInicio": "19:00",
@@ -1791,10 +1780,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-161.png"
+    "cartaz": "assets/img/agenda/evento-160.png"
   },
   {
-    "id": 162,
+    "id": 161,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-01",
     "horaInicio": "17:40",
@@ -1805,7 +1794,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 163,
+    "id": 162,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-03-01",
     "horaInicio": "18:15",
@@ -1816,7 +1805,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 164,
+    "id": 163,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-02",
     "horaInicio": "09:00",
@@ -1827,7 +1816,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 165,
+    "id": 164,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-02",
     "horaInicio": "17:40",
@@ -1838,7 +1827,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 166,
+    "id": 165,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-03-03",
     "horaInicio": "09:00",
@@ -1849,7 +1838,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 167,
+    "id": 166,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-03",
     "horaInicio": "17:40",
@@ -1860,7 +1849,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 168,
+    "id": 167,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-04",
     "horaInicio": "09:00",
@@ -1871,7 +1860,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 169,
+    "id": 168,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-04",
     "horaInicio": "17:40",
@@ -1882,7 +1871,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 170,
+    "id": 169,
     "titulo": "24 h para o Senhor",
     "data": "2027-03-05",
     "horaInicio": "Todo o dia",
@@ -1893,7 +1882,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 171,
+    "id": 170,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-03-05",
     "horaInicio": "09:00",
@@ -1904,7 +1893,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 172,
+    "id": 171,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-05",
     "horaInicio": "17:40",
@@ -1915,7 +1904,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 173,
+    "id": 172,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-03-06",
     "horaInicio": "19:00",
@@ -1923,10 +1912,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-173.png"
+    "cartaz": "assets/img/agenda/evento-172.png"
   },
   {
-    "id": 174,
+    "id": 173,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-08",
     "horaInicio": "17:40",
@@ -1937,7 +1926,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 175,
+    "id": 174,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-03-08",
     "horaInicio": "18:15",
@@ -1948,11 +1937,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 176,
+    "id": 175,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-09",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 176,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-03-09",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -1960,17 +1960,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 177,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 178,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-03-10",
     "horaInicio": "09:00",
@@ -1981,7 +1970,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 179,
+    "id": 178,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-10",
     "horaInicio": "17:40",
@@ -1992,7 +1981,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 180,
+    "id": 179,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-11",
     "horaInicio": "09:00",
@@ -2003,7 +1992,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 181,
+    "id": 180,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-11",
     "horaInicio": "17:40",
@@ -2014,7 +2003,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 182,
+    "id": 181,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-03-12",
     "horaInicio": "09:00",
@@ -2025,7 +2014,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 183,
+    "id": 182,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-12",
     "horaInicio": "17:40",
@@ -2036,7 +2025,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 184,
+    "id": 183,
     "titulo": "Via Sacra",
     "data": "2027-03-12",
     "horaInicio": "20:30",
@@ -2047,7 +2036,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 185,
+    "id": 184,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-03-13",
     "horaInicio": "19:00",
@@ -2055,10 +2044,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-185.png"
+    "cartaz": "assets/img/agenda/evento-184.png"
   },
   {
-    "id": 186,
+    "id": 185,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-15",
     "horaInicio": "17:40",
@@ -2069,7 +2058,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 187,
+    "id": 186,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-03-15",
     "horaInicio": "18:15",
@@ -2080,11 +2069,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 188,
+    "id": 187,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-16",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 188,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-03-16",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2092,10 +2092,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 189,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-16",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-03-17",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2103,10 +2103,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 190,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-17",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2114,10 +2114,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 191,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-17",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-03-18",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2125,10 +2125,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 192,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-18",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2136,10 +2136,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 193,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-18",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-03-19",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2147,10 +2147,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 194,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-19",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2158,17 +2158,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 195,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-19",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 196,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-03-20",
     "horaInicio": "19:00",
@@ -2176,10 +2165,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-196.png"
+    "cartaz": "assets/img/agenda/evento-195.png"
   },
   {
-    "id": 197,
+    "id": 196,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-22",
     "horaInicio": "17:40",
@@ -2190,7 +2179,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 198,
+    "id": 197,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-03-22",
     "horaInicio": "18:15",
@@ -2201,11 +2190,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 199,
+    "id": 198,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-23",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 199,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-03-23",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2213,10 +2213,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 200,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-23",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-03-24",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2224,10 +2224,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 201,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-24",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2235,10 +2235,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 202,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-24",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-03-25",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2246,10 +2246,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 203,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-25",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2257,10 +2257,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 204,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-25",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-03-26",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2268,10 +2268,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 205,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-26",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2279,17 +2279,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 206,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-26",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 207,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-03-27",
     "horaInicio": "19:00",
@@ -2297,10 +2286,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-207.png"
+    "cartaz": "assets/img/agenda/evento-206.png"
   },
   {
-    "id": 208,
+    "id": 207,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-29",
     "horaInicio": "17:40",
@@ -2311,7 +2300,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 209,
+    "id": 208,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-03-29",
     "horaInicio": "18:15",
@@ -2322,11 +2311,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 210,
+    "id": 209,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-03-30",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 210,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-03-30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2334,10 +2334,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 211,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-30",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-03-31",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2345,10 +2345,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 212,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-03-31",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2356,10 +2356,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 213,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-03-31",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-04-01",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2367,10 +2367,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 214,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-01",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2378,10 +2378,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 215,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-04-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-04-02",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2389,10 +2389,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 216,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-02",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2400,17 +2400,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 217,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-04-02",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 218,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-04-03",
     "horaInicio": "19:00",
@@ -2418,10 +2407,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-218.png"
+    "cartaz": "assets/img/agenda/evento-217.png"
   },
   {
-    "id": 219,
+    "id": 218,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-05",
     "horaInicio": "17:40",
@@ -2432,7 +2421,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 220,
+    "id": 219,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-04-05",
     "horaInicio": "18:15",
@@ -2443,11 +2432,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 221,
+    "id": 220,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-06",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 221,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-04-06",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2455,17 +2455,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 222,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-04-06",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 223,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-07",
     "horaInicio": "09:00",
@@ -2476,7 +2465,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 224,
+    "id": 223,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-07",
     "horaInicio": "17:40",
@@ -2487,7 +2476,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 225,
+    "id": 224,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-08",
     "horaInicio": "09:00",
@@ -2498,7 +2487,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 226,
+    "id": 225,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-08",
     "horaInicio": "17:40",
@@ -2509,7 +2498,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 227,
+    "id": 226,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-09",
     "horaInicio": "09:00",
@@ -2520,7 +2509,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 228,
+    "id": 227,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-09",
     "horaInicio": "17:40",
@@ -2531,7 +2520,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 229,
+    "id": 228,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-04-10",
     "horaInicio": "19:00",
@@ -2539,10 +2528,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-229.png"
+    "cartaz": "assets/img/agenda/evento-228.png"
   },
   {
-    "id": 230,
+    "id": 229,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-12",
     "horaInicio": "17:40",
@@ -2553,7 +2542,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 231,
+    "id": 230,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-04-12",
     "horaInicio": "18:15",
@@ -2564,11 +2553,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 232,
+    "id": 231,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-13",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 232,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-04-13",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2576,17 +2576,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 233,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-04-13",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 234,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-14",
     "horaInicio": "09:00",
@@ -2597,7 +2586,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 235,
+    "id": 234,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-14",
     "horaInicio": "17:40",
@@ -2608,7 +2597,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 236,
+    "id": 235,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-15",
     "horaInicio": "09:00",
@@ -2619,7 +2608,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 237,
+    "id": 236,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-15",
     "horaInicio": "17:40",
@@ -2630,7 +2619,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 238,
+    "id": 237,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-16",
     "horaInicio": "09:00",
@@ -2641,7 +2630,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 239,
+    "id": 238,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-16",
     "horaInicio": "17:40",
@@ -2652,7 +2641,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 240,
+    "id": 239,
     "titulo": "Festa da Fé - Dia do Bom Pastor",
     "data": "2027-04-17",
     "horaInicio": "Todo o dia",
@@ -2663,7 +2652,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 241,
+    "id": 240,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-04-17",
     "horaInicio": "19:00",
@@ -2671,10 +2660,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-241.png"
+    "cartaz": "assets/img/agenda/evento-240.png"
   },
   {
-    "id": 242,
+    "id": 241,
     "titulo": "Festa da Fé - Dia do Bom Pastor",
     "data": "2027-04-18",
     "horaInicio": "Todo o dia",
@@ -2685,7 +2674,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 243,
+    "id": 242,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-19",
     "horaInicio": "17:40",
@@ -2696,7 +2685,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 244,
+    "id": 243,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-04-19",
     "horaInicio": "18:15",
@@ -2707,11 +2696,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 245,
+    "id": 244,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-20",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 245,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-04-20",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2719,17 +2719,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 246,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-04-20",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 247,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-21",
     "horaInicio": "09:00",
@@ -2740,7 +2729,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 248,
+    "id": 247,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-21",
     "horaInicio": "17:40",
@@ -2751,7 +2740,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 249,
+    "id": 248,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-22",
     "horaInicio": "09:00",
@@ -2762,7 +2751,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 250,
+    "id": 249,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-22",
     "horaInicio": "17:40",
@@ -2773,7 +2762,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 251,
+    "id": 250,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-23",
     "horaInicio": "09:00",
@@ -2784,7 +2773,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 252,
+    "id": 251,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-23",
     "horaInicio": "17:40",
@@ -2795,7 +2784,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 253,
+    "id": 252,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-04-24",
     "horaInicio": "19:00",
@@ -2803,10 +2792,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-253.png"
+    "cartaz": "assets/img/agenda/evento-252.png"
   },
   {
-    "id": 254,
+    "id": 253,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-26",
     "horaInicio": "17:40",
@@ -2817,7 +2806,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 255,
+    "id": 254,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-04-26",
     "horaInicio": "18:15",
@@ -2828,11 +2817,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 256,
+    "id": 255,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-27",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 256,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-04-27",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2840,17 +2840,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 257,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-04-27",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 258,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-28",
     "horaInicio": "09:00",
@@ -2861,7 +2850,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 259,
+    "id": 258,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-28",
     "horaInicio": "17:40",
@@ -2872,7 +2861,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 260,
+    "id": 259,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-04-29",
     "horaInicio": "09:00",
@@ -2883,7 +2872,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 261,
+    "id": 260,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-29",
     "horaInicio": "17:40",
@@ -2894,7 +2883,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 262,
+    "id": 261,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-04-30",
     "horaInicio": "09:00",
@@ -2905,7 +2894,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 263,
+    "id": 262,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-04-30",
     "horaInicio": "17:40",
@@ -2916,7 +2905,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 264,
+    "id": 263,
     "titulo": "Festa da Avé Maria",
     "data": "2027-05-01",
     "horaInicio": "Todo o dia",
@@ -2927,7 +2916,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 265,
+    "id": 264,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-05-01",
     "horaInicio": "19:00",
@@ -2935,10 +2924,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-265.png"
+    "cartaz": "assets/img/agenda/evento-264.png"
   },
   {
-    "id": 266,
+    "id": 265,
     "titulo": "Festa da Avé Maria",
     "data": "2027-05-02",
     "horaInicio": "Todo o dia",
@@ -2949,7 +2938,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 267,
+    "id": 266,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-03",
     "horaInicio": "17:40",
@@ -2960,7 +2949,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 268,
+    "id": 267,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-05-03",
     "horaInicio": "18:15",
@@ -2971,11 +2960,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 269,
+    "id": 268,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-04",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 269,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-05-04",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -2983,17 +2983,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 270,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-05-04",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 271,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-05",
     "horaInicio": "09:00",
@@ -3004,7 +2993,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 272,
+    "id": 271,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-05",
     "horaInicio": "17:40",
@@ -3015,7 +3004,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 273,
+    "id": 272,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-06",
     "horaInicio": "09:00",
@@ -3026,7 +3015,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 274,
+    "id": 273,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-06",
     "horaInicio": "17:40",
@@ -3037,7 +3026,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 275,
+    "id": 274,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-07",
     "horaInicio": "09:00",
@@ -3048,7 +3037,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 276,
+    "id": 275,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-07",
     "horaInicio": "17:40",
@@ -3059,7 +3048,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 277,
+    "id": 276,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-05-08",
     "horaInicio": "19:00",
@@ -3067,10 +3056,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-277.png"
+    "cartaz": "assets/img/agenda/evento-276.png"
   },
   {
-    "id": 278,
+    "id": 277,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-10",
     "horaInicio": "17:40",
@@ -3081,7 +3070,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 279,
+    "id": 278,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-05-10",
     "horaInicio": "18:15",
@@ -3092,7 +3081,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 280,
+    "id": 279,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-11",
     "horaInicio": "09:00",
@@ -3103,7 +3092,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 281,
+    "id": 280,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-11",
     "horaInicio": "17:40",
@@ -3114,7 +3103,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 282,
+    "id": 281,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-12",
     "horaInicio": "09:00",
@@ -3125,7 +3114,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 283,
+    "id": 282,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-12",
     "horaInicio": "17:40",
@@ -3136,7 +3125,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 284,
+    "id": 283,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-13",
     "horaInicio": "09:00",
@@ -3147,7 +3136,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 285,
+    "id": 284,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-13",
     "horaInicio": "17:40",
@@ -3158,7 +3147,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 286,
+    "id": 285,
     "titulo": "Festa do Perdão",
     "data": "2027-05-14",
     "horaInicio": "Todo o dia",
@@ -3169,7 +3158,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 287,
+    "id": 286,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-14",
     "horaInicio": "09:00",
@@ -3180,7 +3169,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 288,
+    "id": 287,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-14",
     "horaInicio": "17:40",
@@ -3191,7 +3180,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 289,
+    "id": 288,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-05-15",
     "horaInicio": "19:00",
@@ -3199,10 +3188,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-289.png"
+    "cartaz": "assets/img/agenda/evento-288.png"
   },
   {
-    "id": 290,
+    "id": 289,
     "titulo": "Festa da Eucaristia (Primeira Comunhão)",
     "data": "2027-05-16",
     "horaInicio": "Todo o dia",
@@ -3213,7 +3202,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 291,
+    "id": 290,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-17",
     "horaInicio": "17:40",
@@ -3224,7 +3213,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 292,
+    "id": 291,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-05-17",
     "horaInicio": "18:15",
@@ -3235,7 +3224,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 293,
+    "id": 292,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-18",
     "horaInicio": "09:00",
@@ -3246,7 +3235,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 294,
+    "id": 293,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-18",
     "horaInicio": "17:40",
@@ -3257,7 +3246,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 295,
+    "id": 294,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-19",
     "horaInicio": "09:00",
@@ -3268,7 +3257,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 296,
+    "id": 295,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-19",
     "horaInicio": "17:40",
@@ -3279,7 +3268,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 297,
+    "id": 296,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-20",
     "horaInicio": "09:00",
@@ -3290,7 +3279,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 298,
+    "id": 297,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-20",
     "horaInicio": "17:40",
@@ -3301,7 +3290,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 299,
+    "id": 298,
     "titulo": "Festa do Perdão",
     "data": "2027-05-21",
     "horaInicio": "Todo o dia",
@@ -3312,7 +3301,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 300,
+    "id": 299,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-21",
     "horaInicio": "09:00",
@@ -3323,7 +3312,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 301,
+    "id": 300,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-21",
     "horaInicio": "17:40",
@@ -3334,7 +3323,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 302,
+    "id": 301,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-05-22",
     "horaInicio": "19:00",
@@ -3342,10 +3331,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-302.png"
+    "cartaz": "assets/img/agenda/evento-301.png"
   },
   {
-    "id": 303,
+    "id": 302,
     "titulo": "Festa da Eucaristia (Primeira Comunhão)",
     "data": "2027-05-23",
     "horaInicio": "Todo o dia",
@@ -3356,7 +3345,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 304,
+    "id": 303,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-24",
     "horaInicio": "17:40",
@@ -3367,7 +3356,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 305,
+    "id": 304,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-05-24",
     "horaInicio": "18:15",
@@ -3378,7 +3367,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 306,
+    "id": 305,
     "titulo": "Festa do Perdão",
     "data": "2027-05-25",
     "horaInicio": "Todo o dia",
@@ -3389,7 +3378,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 307,
+    "id": 306,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-25",
     "horaInicio": "09:00",
@@ -3400,7 +3389,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 308,
+    "id": 307,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-25",
     "horaInicio": "17:40",
@@ -3411,7 +3400,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 309,
+    "id": 308,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-26",
     "horaInicio": "09:00",
@@ -3422,12 +3411,23 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 310,
+    "id": 309,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-26",
     "horaInicio": "17:40",
     "horaFim": "18:10",
     "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 310,
+    "titulo": "Missa e Procissão do Corpo de Deus",
+    "data": "2027-05-27",
+    "horaInicio": "Todo o dia",
+    "horaFim": "",
+    "categoria": "comunidade",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
     "cartaz": null
@@ -3445,17 +3445,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 312,
-    "titulo": "Missa e Procissão do Corpo de Deus",
-    "data": "2027-05-27",
-    "horaInicio": "Todo o dia",
-    "horaFim": "",
-    "categoria": "comunidade",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 313,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-05-27",
     "horaInicio": "09:00",
@@ -3466,7 +3455,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 314,
+    "id": 313,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-27",
     "horaInicio": "17:40",
@@ -3477,7 +3466,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 315,
+    "id": 314,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-05-28",
     "horaInicio": "09:00",
@@ -3488,7 +3477,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 316,
+    "id": 315,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-28",
     "horaInicio": "17:40",
@@ -3499,7 +3488,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 317,
+    "id": 316,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-05-29",
     "horaInicio": "19:00",
@@ -3507,10 +3496,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-317.png"
+    "cartaz": "assets/img/agenda/evento-316.png"
   },
   {
-    "id": 318,
+    "id": 317,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-05-31",
     "horaInicio": "17:40",
@@ -3521,7 +3510,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 319,
+    "id": 318,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-05-31",
     "horaInicio": "18:15",
@@ -3532,7 +3521,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 320,
+    "id": 319,
     "titulo": "Procissão 3 pastorinhos",
     "data": "2027-05-31",
     "horaInicio": "21:00",
@@ -3543,11 +3532,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 321,
+    "id": 320,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-01",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 321,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-06-01",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3555,10 +3555,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 322,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-06-02",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3566,10 +3566,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 323,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-02",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3577,10 +3577,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 324,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-02",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-06-03",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3588,10 +3588,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 325,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-03",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3599,10 +3599,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 326,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-03",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-06-04",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3610,10 +3610,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 327,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-04",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3621,17 +3621,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 328,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-04",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 329,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-06-05",
     "horaInicio": "19:00",
@@ -3639,10 +3628,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-329.png"
+    "cartaz": "assets/img/agenda/evento-328.png"
   },
   {
-    "id": 330,
+    "id": 329,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-07",
     "horaInicio": "17:40",
@@ -3653,7 +3642,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 331,
+    "id": 330,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-06-07",
     "horaInicio": "18:15",
@@ -3664,11 +3653,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 332,
+    "id": 331,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-08",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 332,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-06-08",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3676,10 +3676,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 333,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-08",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-06-09",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3687,10 +3687,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 334,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-09",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3698,10 +3698,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 335,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-06-10",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3709,10 +3709,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 336,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-10",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3720,10 +3720,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 337,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-10",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-06-11",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3731,10 +3731,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 338,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-11",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3742,17 +3742,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 339,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-11",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 340,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-06-12",
     "horaInicio": "19:00",
@@ -3760,10 +3749,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-340.png"
+    "cartaz": "assets/img/agenda/evento-339.png"
   },
   {
-    "id": 341,
+    "id": 340,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-14",
     "horaInicio": "17:40",
@@ -3774,7 +3763,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 342,
+    "id": 341,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-06-14",
     "horaInicio": "18:15",
@@ -3785,11 +3774,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 343,
+    "id": 342,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-15",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 343,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-06-15",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -3797,17 +3797,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 344,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-15",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 345,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-06-16",
     "horaInicio": "09:00",
@@ -3818,7 +3807,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 346,
+    "id": 345,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-16",
     "horaInicio": "17:40",
@@ -3829,7 +3818,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 347,
+    "id": 346,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-17",
     "horaInicio": "09:00",
@@ -3840,7 +3829,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 348,
+    "id": 347,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-17",
     "horaInicio": "17:40",
@@ -3851,7 +3840,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 349,
+    "id": 348,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-06-18",
     "horaInicio": "09:00",
@@ -3862,7 +3851,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 350,
+    "id": 349,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-18",
     "horaInicio": "17:40",
@@ -3873,7 +3862,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 351,
+    "id": 350,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-06-19",
     "horaInicio": "19:00",
@@ -3881,10 +3870,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-351.png"
+    "cartaz": "assets/img/agenda/evento-350.png"
   },
   {
-    "id": 352,
+    "id": 351,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-21",
     "horaInicio": "17:40",
@@ -3895,7 +3884,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 353,
+    "id": 352,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-06-21",
     "horaInicio": "18:15",
@@ -3906,7 +3895,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 354,
+    "id": 353,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-22",
     "horaInicio": "09:00",
@@ -3917,7 +3906,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 355,
+    "id": 354,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-22",
     "horaInicio": "17:40",
@@ -3928,7 +3917,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 356,
+    "id": 355,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-06-23",
     "horaInicio": "09:00",
@@ -3939,7 +3928,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 357,
+    "id": 356,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-23",
     "horaInicio": "17:40",
@@ -3950,7 +3939,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 358,
+    "id": 357,
     "titulo": "Dia de S. João Baptista",
     "data": "2027-06-24",
     "horaInicio": "Todo o dia",
@@ -3961,7 +3950,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 359,
+    "id": 358,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-24",
     "horaInicio": "09:00",
@@ -3972,7 +3961,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 360,
+    "id": 359,
     "titulo": "Festa de Encerramento",
     "data": "2027-06-24",
     "horaInicio": "16:30",
@@ -3983,7 +3972,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 361,
+    "id": 360,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-24",
     "horaInicio": "17:40",
@@ -3994,11 +3983,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 362,
+    "id": 361,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-06-25",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 362,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-06-25",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4006,17 +4006,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 363,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-25",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 364,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-06-26",
     "horaInicio": "19:00",
@@ -4024,10 +4013,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-364.png"
+    "cartaz": "assets/img/agenda/evento-363.png"
   },
   {
-    "id": 365,
+    "id": 364,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-28",
     "horaInicio": "17:40",
@@ -4038,7 +4027,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 366,
+    "id": 365,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-06-28",
     "horaInicio": "18:15",
@@ -4049,11 +4038,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 367,
+    "id": 366,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-06-29",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 367,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-06-29",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4061,10 +4061,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 368,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-29",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-06-30",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4072,10 +4072,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 369,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-06-30",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4083,10 +4083,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 370,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-06-30",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-07-01",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4094,10 +4094,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 371,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-01",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4105,10 +4105,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 372,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-02",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4116,10 +4116,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 373,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-02",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4127,17 +4127,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 374,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-02",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 375,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-07-03",
     "horaInicio": "19:00",
@@ -4145,10 +4134,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-375.png"
+    "cartaz": "assets/img/agenda/evento-374.png"
   },
   {
-    "id": 376,
+    "id": 375,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-05",
     "horaInicio": "17:40",
@@ -4159,7 +4148,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 377,
+    "id": 376,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-07-05",
     "horaInicio": "18:15",
@@ -4170,11 +4159,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 378,
+    "id": 377,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-07-06",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 378,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-07-06",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4182,10 +4182,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 379,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-06",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-07",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4193,10 +4193,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 380,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-07",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4204,10 +4204,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 381,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-07",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-07-08",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4215,10 +4215,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 382,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-08",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4226,10 +4226,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 383,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-08",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-09",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4237,10 +4237,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 384,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-09",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4248,17 +4248,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 385,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 386,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-07-10",
     "horaInicio": "19:00",
@@ -4266,10 +4255,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-386.png"
+    "cartaz": "assets/img/agenda/evento-385.png"
   },
   {
-    "id": 387,
+    "id": 386,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-12",
     "horaInicio": "17:40",
@@ -4280,7 +4269,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 388,
+    "id": 387,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-07-12",
     "horaInicio": "18:15",
@@ -4291,11 +4280,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 389,
+    "id": 388,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-07-13",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 389,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-07-13",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4303,10 +4303,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 390,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-13",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-14",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4314,10 +4314,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 391,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-14",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4325,10 +4325,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 392,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-14",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-07-15",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4336,10 +4336,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 393,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-15",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4347,10 +4347,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 394,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-15",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-16",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4358,10 +4358,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 395,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-16",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4369,17 +4369,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 396,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-16",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 397,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-07-17",
     "horaInicio": "19:00",
@@ -4387,10 +4376,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-397.png"
+    "cartaz": "assets/img/agenda/evento-396.png"
   },
   {
-    "id": 398,
+    "id": 397,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-19",
     "horaInicio": "17:40",
@@ -4401,7 +4390,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 399,
+    "id": 398,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-07-19",
     "horaInicio": "18:15",
@@ -4412,11 +4401,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 400,
+    "id": 399,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-07-20",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 400,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-07-20",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4424,10 +4424,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 401,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-20",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-21",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4435,10 +4435,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 402,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-21",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4446,10 +4446,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 403,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-21",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-07-22",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4457,10 +4457,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 404,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-22",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4468,10 +4468,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 405,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-22",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-23",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4479,10 +4479,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 406,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-23",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4490,17 +4490,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 407,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-23",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 408,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-07-24",
     "horaInicio": "19:00",
@@ -4508,10 +4497,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-408.png"
+    "cartaz": "assets/img/agenda/evento-407.png"
   },
   {
-    "id": 409,
+    "id": 408,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-26",
     "horaInicio": "17:40",
@@ -4522,7 +4511,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 410,
+    "id": 409,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-07-26",
     "horaInicio": "18:15",
@@ -4533,11 +4522,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 411,
+    "id": 410,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-07-27",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 411,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-07-27",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4545,10 +4545,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 412,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-27",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-28",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4556,10 +4556,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 413,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-28",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4567,10 +4567,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 414,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-28",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-07-29",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4578,10 +4578,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 415,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-29",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4589,10 +4589,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 416,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-29",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-07-30",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4600,10 +4600,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 417,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-07-30",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4611,17 +4611,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 418,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-07-30",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 419,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-07-31",
     "horaInicio": "19:00",
@@ -4629,10 +4618,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-419.png"
+    "cartaz": "assets/img/agenda/evento-418.png"
   },
   {
-    "id": 420,
+    "id": 419,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-02",
     "horaInicio": "17:40",
@@ -4643,7 +4632,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 421,
+    "id": 420,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-08-02",
     "horaInicio": "18:15",
@@ -4654,11 +4643,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 422,
+    "id": 421,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-08-03",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 422,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-08-03",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4666,10 +4666,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 423,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-03",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-04",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4677,10 +4677,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 424,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-04",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4688,10 +4688,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 425,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-04",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-08-05",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4699,10 +4699,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 426,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-05",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4710,10 +4710,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 427,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-05",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-06",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4721,10 +4721,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 428,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-06",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4732,17 +4732,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 429,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-06",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 430,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-08-07",
     "horaInicio": "19:00",
@@ -4750,10 +4739,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-430.png"
+    "cartaz": "assets/img/agenda/evento-429.png"
   },
   {
-    "id": 431,
+    "id": 430,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-09",
     "horaInicio": "17:40",
@@ -4764,7 +4753,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 432,
+    "id": 431,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-08-09",
     "horaInicio": "18:15",
@@ -4775,11 +4764,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 433,
+    "id": 432,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-08-10",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 433,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-08-10",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4787,10 +4787,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 434,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-10",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-11",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4798,10 +4798,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 435,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-11",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4809,10 +4809,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 436,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-11",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-08-12",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4820,10 +4820,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 437,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-12",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4831,10 +4831,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 438,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-12",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-13",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4842,10 +4842,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 439,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-13",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4853,17 +4853,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 440,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-13",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 441,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-08-14",
     "horaInicio": "19:00",
@@ -4871,10 +4860,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-441.png"
+    "cartaz": "assets/img/agenda/evento-440.png"
   },
   {
-    "id": 442,
+    "id": 441,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-16",
     "horaInicio": "17:40",
@@ -4885,7 +4874,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 443,
+    "id": 442,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-08-16",
     "horaInicio": "18:15",
@@ -4896,11 +4885,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 444,
+    "id": 443,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-08-17",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 444,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-08-17",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4908,10 +4908,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 445,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-17",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-18",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4919,10 +4919,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 446,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-18",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4930,10 +4930,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 447,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-18",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-08-19",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4941,10 +4941,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 448,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-19",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4952,10 +4952,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 449,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-19",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-20",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4963,10 +4963,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 450,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-20",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -4974,17 +4974,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 451,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-20",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 452,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-08-21",
     "horaInicio": "19:00",
@@ -4992,10 +4981,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-452.png"
+    "cartaz": "assets/img/agenda/evento-451.png"
   },
   {
-    "id": 453,
+    "id": 452,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-23",
     "horaInicio": "17:40",
@@ -5006,7 +4995,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 454,
+    "id": 453,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-08-23",
     "horaInicio": "18:15",
@@ -5017,11 +5006,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 455,
+    "id": 454,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-08-24",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 455,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-08-24",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5029,10 +5029,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 456,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-24",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-25",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5040,10 +5040,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 457,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-25",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5051,10 +5051,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 458,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-25",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-08-26",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5062,10 +5062,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 459,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-26",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5073,10 +5073,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 460,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-26",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-08-27",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5084,10 +5084,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 461,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-27",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5095,17 +5095,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 462,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-27",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 463,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-08-28",
     "horaInicio": "19:00",
@@ -5113,10 +5102,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-463.png"
+    "cartaz": "assets/img/agenda/evento-462.png"
   },
   {
-    "id": 464,
+    "id": 463,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-08-30",
     "horaInicio": "17:40",
@@ -5127,7 +5116,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 465,
+    "id": 464,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-08-30",
     "horaInicio": "18:15",
@@ -5138,11 +5127,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 466,
+    "id": 465,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-08-31",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 466,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-08-31",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5150,10 +5150,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 467,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-08-31",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-01",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5161,10 +5161,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 468,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-01",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5172,10 +5172,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 469,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-09-02",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5183,10 +5183,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 470,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-02",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5194,10 +5194,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 471,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-02",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-03",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5205,10 +5205,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 472,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-03",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5216,17 +5216,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 473,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-03",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 474,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-09-04",
     "horaInicio": "19:00",
@@ -5234,10 +5223,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-474.png"
+    "cartaz": "assets/img/agenda/evento-473.png"
   },
   {
-    "id": 475,
+    "id": 474,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-06",
     "horaInicio": "17:40",
@@ -5248,7 +5237,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 476,
+    "id": 475,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-09-06",
     "horaInicio": "18:15",
@@ -5259,11 +5248,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 477,
+    "id": 476,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-09-07",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 477,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-09-07",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5271,10 +5271,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 478,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-07",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-08",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5282,10 +5282,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 479,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-08",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5293,10 +5293,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 480,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-08",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-09-09",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5304,10 +5304,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 481,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-09",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5315,10 +5315,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 482,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-10",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5326,10 +5326,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 483,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-10",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5337,17 +5337,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 484,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-10",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 485,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-09-11",
     "horaInicio": "19:00",
@@ -5355,10 +5344,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-485.png"
+    "cartaz": "assets/img/agenda/evento-484.png"
   },
   {
-    "id": 486,
+    "id": 485,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-13",
     "horaInicio": "17:40",
@@ -5369,7 +5358,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 487,
+    "id": 486,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-09-13",
     "horaInicio": "18:15",
@@ -5380,11 +5369,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 488,
+    "id": 487,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-09-14",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 488,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-09-14",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5392,10 +5392,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 489,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-14",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-15",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5403,10 +5403,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 490,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-15",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5414,10 +5414,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 491,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-15",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-09-16",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5425,10 +5425,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 492,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-16",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5436,10 +5436,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 493,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-16",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-17",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5447,10 +5447,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 494,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-17",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5458,17 +5458,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 495,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-17",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 496,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-09-18",
     "horaInicio": "19:00",
@@ -5476,10 +5465,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-496.png"
+    "cartaz": "assets/img/agenda/evento-495.png"
   },
   {
-    "id": 497,
+    "id": 496,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-20",
     "horaInicio": "17:40",
@@ -5490,7 +5479,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 498,
+    "id": 497,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-09-20",
     "horaInicio": "18:15",
@@ -5501,11 +5490,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 499,
+    "id": 498,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-09-21",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 499,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-09-21",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5513,10 +5513,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 500,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-21",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-22",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5524,10 +5524,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 501,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-22",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5535,10 +5535,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 502,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-22",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-09-23",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5546,10 +5546,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 503,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-23",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5557,10 +5557,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 504,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-23",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-24",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5568,10 +5568,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 505,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-24",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5579,17 +5579,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 506,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-24",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 507,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-09-25",
     "horaInicio": "19:00",
@@ -5597,10 +5586,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-507.png"
+    "cartaz": "assets/img/agenda/evento-506.png"
   },
   {
-    "id": 508,
+    "id": 507,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-27",
     "horaInicio": "17:40",
@@ -5611,7 +5600,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 509,
+    "id": 508,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-09-27",
     "horaInicio": "18:15",
@@ -5622,11 +5611,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 510,
+    "id": 509,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-09-28",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 510,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-09-28",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5634,10 +5634,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 511,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-28",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-09-29",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5645,10 +5645,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 512,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-29",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5656,10 +5656,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 513,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-29",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-09-30",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5667,10 +5667,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 514,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-09-30",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5678,10 +5678,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 515,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-09-30",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-01",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5689,10 +5689,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 516,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-01",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5700,17 +5700,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 517,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-01",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 518,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-10-02",
     "horaInicio": "19:00",
@@ -5718,10 +5707,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-518.png"
+    "cartaz": "assets/img/agenda/evento-517.png"
   },
   {
-    "id": 519,
+    "id": 518,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-04",
     "horaInicio": "17:40",
@@ -5732,7 +5721,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 520,
+    "id": 519,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-10-04",
     "horaInicio": "18:15",
@@ -5743,11 +5732,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 521,
+    "id": 520,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-10-05",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 521,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-10-05",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5755,10 +5755,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 522,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-05",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-06",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5766,10 +5766,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 523,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-06",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5777,10 +5777,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 524,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-06",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-10-07",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5788,10 +5788,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 525,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-07",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5799,10 +5799,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 526,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-07",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-08",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5810,10 +5810,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 527,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-08",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5821,17 +5821,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 528,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-08",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 529,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-10-09",
     "horaInicio": "19:00",
@@ -5839,10 +5828,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-529.png"
+    "cartaz": "assets/img/agenda/evento-528.png"
   },
   {
-    "id": 530,
+    "id": 529,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-11",
     "horaInicio": "17:40",
@@ -5853,7 +5842,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 531,
+    "id": 530,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-10-11",
     "horaInicio": "18:15",
@@ -5864,11 +5853,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 532,
+    "id": 531,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-10-12",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 532,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-10-12",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5876,10 +5876,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 533,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-12",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-13",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5887,10 +5887,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 534,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-13",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5898,10 +5898,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 535,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-13",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-10-14",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5909,10 +5909,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 536,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-14",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5920,10 +5920,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 537,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-14",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-15",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5931,10 +5931,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 538,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-15",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5942,17 +5942,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 539,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-15",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 540,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-10-16",
     "horaInicio": "19:00",
@@ -5960,10 +5949,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-540.png"
+    "cartaz": "assets/img/agenda/evento-539.png"
   },
   {
-    "id": 541,
+    "id": 540,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-18",
     "horaInicio": "17:40",
@@ -5974,7 +5963,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 542,
+    "id": 541,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-10-18",
     "horaInicio": "18:15",
@@ -5985,11 +5974,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 543,
+    "id": 542,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-10-19",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 543,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-10-19",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -5997,10 +5997,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 544,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-19",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-20",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6008,10 +6008,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 545,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-20",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6019,10 +6019,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 546,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-20",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-10-21",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6030,10 +6030,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 547,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-21",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6041,10 +6041,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 548,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-21",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-22",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6052,10 +6052,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 549,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-22",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6063,17 +6063,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 550,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-22",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 551,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-10-23",
     "horaInicio": "19:00",
@@ -6081,10 +6070,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-551.png"
+    "cartaz": "assets/img/agenda/evento-550.png"
   },
   {
-    "id": 552,
+    "id": 551,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-25",
     "horaInicio": "17:40",
@@ -6095,7 +6084,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 553,
+    "id": 552,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-10-25",
     "horaInicio": "18:15",
@@ -6106,11 +6095,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 554,
+    "id": 553,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-10-26",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 554,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-10-26",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6118,10 +6118,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 555,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-26",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-27",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6129,10 +6129,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 556,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-27",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6140,10 +6140,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 557,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-27",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-10-28",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6151,10 +6151,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 558,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-28",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6162,10 +6162,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 559,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-28",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-10-29",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6173,10 +6173,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 560,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-10-29",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6184,17 +6184,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 561,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-10-29",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 562,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-10-30",
     "horaInicio": "19:00",
@@ -6202,10 +6191,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-562.png"
+    "cartaz": "assets/img/agenda/evento-561.png"
   },
   {
-    "id": 563,
+    "id": 562,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-01",
     "horaInicio": "17:40",
@@ -6216,7 +6205,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 564,
+    "id": 563,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-11-01",
     "horaInicio": "18:15",
@@ -6227,11 +6216,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 565,
+    "id": 564,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-11-02",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 565,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-11-02",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6239,10 +6239,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 566,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-02",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-11-03",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6250,10 +6250,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 567,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-03",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6261,10 +6261,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 568,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-03",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-11-04",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6272,10 +6272,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 569,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-04",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6283,10 +6283,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 570,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-04",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-11-05",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6294,10 +6294,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 571,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-05",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6305,17 +6305,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 572,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-05",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 573,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-11-06",
     "horaInicio": "19:00",
@@ -6323,10 +6312,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-573.png"
+    "cartaz": "assets/img/agenda/evento-572.png"
   },
   {
-    "id": 574,
+    "id": 573,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-08",
     "horaInicio": "17:40",
@@ -6337,7 +6326,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 575,
+    "id": 574,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-11-08",
     "horaInicio": "18:15",
@@ -6348,11 +6337,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 576,
+    "id": 575,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-11-09",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 576,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-11-09",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6360,10 +6360,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 577,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-09",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-11-10",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6371,10 +6371,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 578,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-10",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6382,10 +6382,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 579,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-10",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-11-11",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6393,10 +6393,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 580,
-    "titulo": "Missa na Igreja dos Santos Mártires",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-11",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6404,10 +6404,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 581,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-11",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
+    "titulo": "Missa na Igreja de S. Tiago",
+    "data": "2027-11-12",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6415,10 +6415,10 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 582,
-    "titulo": "Missa na Igreja de S. Tiago",
+    "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-12",
-    "horaInicio": "09:00",
-    "horaFim": "09:30",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6426,17 +6426,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 583,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-12",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 584,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-11-13",
     "horaInicio": "19:00",
@@ -6444,10 +6433,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-584.png"
+    "cartaz": "assets/img/agenda/evento-583.png"
   },
   {
-    "id": 585,
+    "id": 584,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-15",
     "horaInicio": "17:40",
@@ -6458,7 +6447,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 586,
+    "id": 585,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-11-15",
     "horaInicio": "18:15",
@@ -6469,11 +6458,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 587,
+    "id": 586,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-11-16",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 587,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-11-16",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6481,17 +6481,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 588,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-16",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 589,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-11-17",
     "horaInicio": "09:00",
@@ -6502,7 +6491,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 590,
+    "id": 589,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-17",
     "horaInicio": "17:40",
@@ -6513,7 +6502,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 591,
+    "id": 590,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-11-18",
     "horaInicio": "09:00",
@@ -6524,7 +6513,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 592,
+    "id": 591,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-18",
     "horaInicio": "17:40",
@@ -6535,7 +6524,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 593,
+    "id": 592,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-11-19",
     "horaInicio": "09:00",
@@ -6546,7 +6535,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 594,
+    "id": 593,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-19",
     "horaInicio": "17:40",
@@ -6557,7 +6546,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 595,
+    "id": 594,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-11-20",
     "horaInicio": "19:00",
@@ -6565,10 +6554,10 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-595.png"
+    "cartaz": "assets/img/agenda/evento-594.png"
   },
   {
-    "id": 596,
+    "id": 595,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-22",
     "horaInicio": "17:40",
@@ -6579,7 +6568,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 597,
+    "id": 596,
     "titulo": "Confissões e Adoração - Igreja da Sé",
     "data": "2027-11-22",
     "horaInicio": "18:15",
@@ -6590,11 +6579,22 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 598,
+    "id": 597,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-11-23",
     "horaInicio": "09:00",
     "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 598,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-11-23",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
@@ -6602,17 +6602,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 599,
-    "titulo": "Missa na Igreja da Sé",
-    "data": "2027-11-23",
-    "horaInicio": "17:40",
-    "horaFim": "18:10",
-    "categoria": "liturgico",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "",
-    "cartaz": null
-  },
-  {
-    "id": 600,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-11-24",
     "horaInicio": "09:00",
@@ -6623,7 +6612,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 601,
+    "id": 600,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-24",
     "horaInicio": "17:40",
@@ -6634,7 +6623,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 602,
+    "id": 601,
     "titulo": "Missa na Igreja dos Santos Mártires",
     "data": "2027-11-25",
     "horaInicio": "09:00",
@@ -6645,7 +6634,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 603,
+    "id": 602,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-25",
     "horaInicio": "17:40",
@@ -6656,7 +6645,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 604,
+    "id": 603,
     "titulo": "Missa na Igreja de S. Tiago",
     "data": "2027-11-26",
     "horaInicio": "09:00",
@@ -6667,7 +6656,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 605,
+    "id": 604,
     "titulo": "Missa na Igreja da Sé",
     "data": "2027-11-26",
     "horaInicio": "17:40",
@@ -6678,7 +6667,7 @@ const PASCOM_EVENTOS = [
     "cartaz": null
   },
   {
-    "id": 606,
+    "id": 605,
     "titulo": "Missa na Igreja de S Tiago",
     "data": "2027-11-27",
     "horaInicio": "19:00",
@@ -6686,6 +6675,28 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "A animação da Eucaristia é realizada pelo grupo de jovens Convivas Fraternos",
-    "cartaz": "assets/img/agenda/evento-606.png"
+    "cartaz": "assets/img/agenda/evento-605.png"
+  },
+  {
+    "id": 606,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-11-29",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 607,
+    "titulo": "Confissões e Adoração - Igreja da Sé",
+    "data": "2027-11-29",
+    "horaInicio": "18:15",
+    "horaFim": "19:35",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "Missa na Igreja da Sé às 17h40 seguida de Adoração ao Santíssimo e Confissões",
+    "cartaz": null
   }
 ];
