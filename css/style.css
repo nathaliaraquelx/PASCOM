@@ -529,25 +529,56 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .daily-placeholder { font-size: 1.05rem; }
 
-/* Folha Paroquial (imagem semanal) */
-.folha-paroquial-card {
+/* Evangelho do Dia + Folha Paroquial (cartão pequeno ao lado) */
+.evangelho-grid { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
+.evangelho-col-principal { flex: 1 1 420px; min-width: 0; }
+.evangelho-col-folha { flex: 0 1 240px; min-width: 0; }
+.folha-widget-kicker {
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  color: var(--gold-800);
+  margin-bottom: 10px;
+}
+.folha-widget-card {
   background: var(--white);
   border: 1px solid var(--gold-border);
   border-radius: var(--radius);
-  padding: 32px;
+  padding: 16px;
   box-shadow: var(--shadow);
   text-align: center;
 }
-.folha-paroquial-img {
+.folha-widget-img {
   display: block;
   width: 100%;
-  max-width: 520px;
-  margin: 0 auto;
-  border-radius: 14px;
-  box-shadow: 0 16px 30px rgba(30,162,182,0.25);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 12px;
   border: 1px solid var(--gold-border);
 }
-.folha-paroquial-data { margin: 18px 0 16px; font-size: 0.9rem; }
+.folha-widget-date { margin: 12px 0 6px; font-size: 0.82rem; }
+.folha-widget-archive { font-size: 0.85rem; font-weight: 600; }
+
+/* Arquivo da Folha Paroquial (folha-paroquial/index.html) */
+.folha-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 24px;
+}
+.folha-card {
+  background: var(--white);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  text-align: center;
+}
+.folha-card img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; object-position: top; }
+.folha-card-body { padding: 14px; }
+.folha-card-date { font-weight: 600; font-size: 0.9rem; display: block; margin-bottom: 8px; }
 .daily-liturgical-time {
   color: var(--text-muted);
   font-size: 0.9rem;
@@ -1234,4 +1265,11 @@ ul { list-style: none; margin: 0; padding: 0; }
     text-align: center;
   }
   .missas-col-cartaz .section-title { justify-content: center; }
+
+  /* Folha Paroquial: a mesma centralização no telemóvel. */
+  .evangelho-col-folha {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
 }

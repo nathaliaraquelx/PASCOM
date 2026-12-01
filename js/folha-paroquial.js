@@ -1,1 +1,1 @@
-const PASCOM_FOLHA_PAROQUIAL = null;
+const PASCOM_FOLHA_PAROQUIAL = [];

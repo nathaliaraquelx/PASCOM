@@ -220,20 +220,26 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  /* ---------- Folha Paroquial (imagem semanal) ----------
-     A imagem vem de js/folha-paroquial.js (PASCOM_FOLHA_PAROQUIAL), gerado
+  /* ---------- Folha Paroquial (imagem semanal, com arquivo) ----------
+     A lista vem de js/folha-paroquial.js (PASCOM_FOLHA_PAROQUIAL), gerado
      periodicamente por um GitHub Action (.github/workflows/folha-paroquial.yml)
-     a partir de um Google Doc. Se ainda não houver folha publicada, mantém-se
-     a mensagem placeholder que já está no HTML. */
-  const folhaCard = document.getElementById('folhaParoquialCard');
-  const folhaParoquial = (typeof PASCOM_FOLHA_PAROQUIAL !== 'undefined') ? PASCOM_FOLHA_PAROQUIAL : null;
+     a partir de uma Google Sheet "índice" (mesmo padrão da Galeria/Notícias).
+     Mostra sempre a folha mais recente; as anteriores ficam no arquivo
+     (folha-paroquial/index.html). Se ainda não houver nenhuma publicada,
+     mantém-se a mensagem placeholder que já está no HTML. */
+  const folhaWidget = document.getElementById('folhaParoquialWidget');
+  const folhas = (typeof PASCOM_FOLHA_PAROQUIAL !== 'undefined' && Array.isArray(PASCOM_FOLHA_PAROQUIAL)) ? PASCOM_FOLHA_PAROQUIAL : [];
 
-  if (folhaCard && folhaParoquial && folhaParoquial.imagem) {
-    const dataFormatada = new Date(folhaParoquial.atualizado + 'T00:00:00').toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
-    folhaCard.innerHTML = `
-      <img src="${folhaParoquial.imagem}" alt="Folha Paroquial desta semana" class="folha-paroquial-img">
-      <p class="folha-paroquial-data muted">Atualizada a ${dataFormatada}</p>
-      <a href="${folhaParoquial.imagem}" download class="btn btn-blue"><i class="fa-solid fa-download"></i> Descarregar</a>
+  if (folhaWidget && folhas.length > 0) {
+    const atual = folhas[0];
+    const dataFormatada = new Date(atual.data + 'T00:00:00').toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
+    const arquivoLink = folhas.length > 1
+      ? '<a href="folha-paroquial/index.html" class="folha-widget-archive">Ver edições anteriores <i class="fa-solid fa-arrow-right"></i></a>'
+      : '';
+    folhaWidget.innerHTML = `
+      <a href="${atual.imagem}" target="_blank" rel="noopener"><img src="${atual.imagem}" alt="Folha Paroquial de ${dataFormatada}" class="folha-widget-img"></a>
+      <p class="folha-widget-date muted">${dataFormatada}</p>
+      ${arquivoLink}
     `;
   }
 
