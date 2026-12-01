@@ -1,0 +1,1 @@
+const PASCOM_FOLHA_PAROQUIAL = null;

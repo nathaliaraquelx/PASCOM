@@ -220,6 +220,23 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
+  /* ---------- Folha Paroquial (imagem semanal) ----------
+     A imagem vem de js/folha-paroquial.js (PASCOM_FOLHA_PAROQUIAL), gerado
+     periodicamente por um GitHub Action (.github/workflows/folha-paroquial.yml)
+     a partir de um Google Doc. Se ainda não houver folha publicada, mantém-se
+     a mensagem placeholder que já está no HTML. */
+  const folhaCard = document.getElementById('folhaParoquialCard');
+  const folhaParoquial = (typeof PASCOM_FOLHA_PAROQUIAL !== 'undefined') ? PASCOM_FOLHA_PAROQUIAL : null;
+
+  if (folhaCard && folhaParoquial && folhaParoquial.imagem) {
+    const dataFormatada = new Date(folhaParoquial.atualizado + 'T00:00:00').toLocaleDateString('pt-PT', { day: 'numeric', month: 'long', year: 'numeric' });
+    folhaCard.innerHTML = `
+      <img src="${folhaParoquial.imagem}" alt="Folha Paroquial desta semana" class="folha-paroquial-img">
+      <p class="folha-paroquial-data muted">Atualizada a ${dataFormatada}</p>
+      <a href="${folhaParoquial.imagem}" download class="btn btn-blue"><i class="fa-solid fa-download"></i> Descarregar</a>
+    `;
+  }
+
   /* ---------- Evangelho / Santo do dia: data de hoje ---------- */
   const today = new Date();
   const formatted = today.toLocaleDateString('pt-PT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });

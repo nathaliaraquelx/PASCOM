@@ -16,9 +16,10 @@ O site usa a Google Fonts (Poppins/Inter) e o Font Awesome via CDN para os tipos
 
 ## Secções incluídas
 
-Início · Patrono (São Carlo Acutis) · História · Pároco · Evangelho do Dia · Santo do Dia ·
-Horário das Missas · Confissões · Dias de Adoração · Catequese · Agenda Paroquial · Notícias ·
-Grupos e Ordens Religiosas · Galeria de Imagens · Velas Virtuais · Contactos.
+Início · Patrono (São Carlo Acutis) · São João Baptista · Nossa Senhora das Graças · História ·
+Pároco · Evangelho do Dia · Santo do Dia · Folha Paroquial · Horário das Missas · Confissões ·
+Dias de Adoração · Catequese · Agenda Paroquial · Notícias · Grupos e Ordens Religiosas ·
+Galeria de Imagens · Velas Virtuais · Contactos.
 
 ## Por preencher antes de publicar
 
@@ -202,6 +203,31 @@ cartaz atual, substituído quando a Sheet é atualizada.
 **Nota:** remover a linha de um dia da Sheet (ou marcar `publicar` como `nao`) tira esse dia do
 slideshow, mas a imagem já descarregada em `assets/img/missas-semana/` não é apagada
 automaticamente. Para a remover de vez, apague o ficheiro à mão.
+
+Está sujeita à mesma limitação de *branch* principal descrita acima para o Evangelho/Santo do dia.
+
+## Folha Paroquial (imagem semanal)
+
+Perto do Evangelho/Santo do Dia há uma secção com a imagem da Folha Paroquial da semana atual
+(a folha com "Observando", "Celebrando" e "Realizando" que já produz). Ao contrário da
+Galeria/Notícias, não há histórico: há sempre **uma** folha atual, substituída quando o Google Doc
+é atualizado com uma imagem nova.
+
+### Configuração inicial (uma vez)
+
+1. Crie um **Google Doc** novo e insira dentro dele só a imagem da Folha Paroquial (PNG ou JPG).
+2. Partilhe o Doc como **"Qualquer pessoa com o link" → Visualizador**: botão **Partilhar** → em
+   "Acesso geral" escolha "Qualquer pessoa com o link" → copie o link.
+3. Em `.github/workflows/folha-paroquial.yml`, substitua `SEU_LINK_AQUI` (variável
+   `FOLHA_PAROQUIAL_DOC_URL`) por esse link, e faça *commit*/*push*.
+
+### Publicar a folha de cada semana
+
+1. Abra o mesmo Google Doc e substitua a imagem antiga pela nova (apague a imagem e insira a nova
+   — não precisa de criar um Doc novo nem de mudar o link partilhado).
+2. No sincronismo seguinte (a cada 6 horas, ou manualmente em **Actions → Publicar Folha Paroquial
+   (Google Docs) → Run workflow**), o Action descarrega a imagem do Doc, grava-a em
+   `assets/img/folha-paroquial/` e atualiza a secção no site (incluindo a data de "Atualizada a...").
 
 Está sujeita à mesma limitação de *branch* principal descrita acima para o Evangelho/Santo do dia.
 
