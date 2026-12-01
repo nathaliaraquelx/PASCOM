@@ -142,15 +142,25 @@
 
 <!-- ================= EVANGELHO DO DIA ================= -->
 <section id="evangelho" class="section section-alt">
-  <div class="container narrow">
+  <div class="container">
     <p class="section-kicker">Alimentar a fé todos os dias</p>
     <h2 class="section-title"><i class="fa-solid fa-book-bible icon-title"></i> Evangelho do Dia</h2>
-    <div class="daily-card">
-      <div class="daily-date" id="gospelDate">&mdash;</div>
-      <p class="daily-liturgical-time" id="gospelLiturgicalTime"></p>
-      <p class="daily-citation" id="gospelCitation"></p>
-      <div class="daily-text" id="gospelText">
-        <p class="daily-placeholder">O texto do Evangelho do dia é atualizado automaticamente todas as manhãs. Se não aparecer, volte a tentar mais tarde.</p>
+    <div class="evangelho-grid">
+      <div class="evangelho-col-principal">
+        <div class="daily-card">
+          <div class="daily-date" id="gospelDate">&mdash;</div>
+          <p class="daily-liturgical-time" id="gospelLiturgicalTime"></p>
+          <p class="daily-citation" id="gospelCitation"></p>
+          <div class="daily-text" id="gospelText">
+            <p class="daily-placeholder">O texto do Evangelho do dia é atualizado automaticamente todas as manhãs. Se não aparecer, volte a tentar mais tarde.</p>
+          </div>
+        </div>
+      </div>
+      <div class="evangelho-col-folha" id="folha-paroquial">
+        <p class="folha-widget-kicker">Folha Paroquial</p>
+        <div class="folha-widget-card" id="folhaParoquialWidget">
+          <p class="missas-empty">A Folha Paroquial desta semana ainda não foi publicada.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -166,17 +176,6 @@
       <p class="daily-saint-name" id="saintName">
         <span class="daily-placeholder">O santo do dia é atualizado automaticamente todas as manhãs. Se não aparecer, volte a tentar mais tarde.</span>
       </p>
-    </div>
-  </div>
-</section>
-
-<!-- ================= FOLHA PAROQUIAL ================= -->
-<section id="folha-paroquial" class="section section-alt">
-  <div class="container narrow">
-    <p class="section-kicker">A semana que vivemos na liturgia</p>
-    <h2 class="section-title"><i class="fa-solid fa-file-lines icon-title"></i> Folha Paroquial</h2>
-    <div class="folha-paroquial-card" id="folhaParoquialCard">
-      <p class="missas-empty">A Folha Paroquial desta semana ainda não foi publicada. Volte em breve! <i class="fa-regular fa-image"></i></p>
     </div>
   </div>
 </section>
