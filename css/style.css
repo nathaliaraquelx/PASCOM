@@ -528,6 +528,26 @@ ul { list-style: none; margin: 0; padding: 0; }
   text-transform: capitalize;
 }
 .daily-placeholder { font-size: 1.05rem; }
+
+/* Folha Paroquial (imagem semanal) */
+.folha-paroquial-card {
+  background: var(--white);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius);
+  padding: 32px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.folha-paroquial-img {
+  display: block;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  border-radius: 14px;
+  box-shadow: 0 16px 30px rgba(30,162,182,0.25);
+  border: 1px solid var(--gold-border);
+}
+.folha-paroquial-data { margin: 18px 0 16px; font-size: 0.9rem; }
 .daily-liturgical-time {
   color: var(--text-muted);
   font-size: 0.9rem;
