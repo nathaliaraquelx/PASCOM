@@ -825,7 +825,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .accordion-item.open .accordion-body { max-height: 240px; padding: 0 20px 18px; }
 
-/* Agenda */
+/* Agenda: Folha Paroquial à esquerda, agenda/calendário à direita */
+.agenda-grid { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
+.agenda-col-folha { flex: 0 1 240px; min-width: 0; }
+.agenda-col-principal { flex: 1 1 420px; min-width: 0; }
 .agenda-list { display: flex; flex-direction: column; gap: 16px; }
 .agenda-item {
   display: flex;
@@ -850,9 +853,6 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .agenda-date .day { font-size: 1.5rem; font-weight: 800; font-family: var(--font-heading); }
 .agenda-date .month { font-size: 0.75rem; text-transform: uppercase; color: var(--gold-200); font-weight: 700; }
-
-/* Folha Paroquial: pequeno quadrado centrado, por baixo da agenda. */
-.agenda-folha-wrap { max-width: 240px; margin: 32px auto 0; }
 
 /* News */
 .news-grid {
@@ -1304,6 +1304,15 @@ ul { list-style: none; margin: 0; padding: 0; }
 
   /* Folha Paroquial / Oração do Dia: a mesma centralização no telemóvel. */
   .evangelho-col-extras {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto;
+  }
+
+  /* Agenda: no telemóvel a agenda/calendário vem primeiro, a Folha
+     Paroquial depois (fica à esquerda, antes da agenda, no desktop). */
+  .agenda-col-principal { order: -1; }
+  .agenda-col-folha {
     width: 100%;
     max-width: 320px;
     margin: 0 auto;
