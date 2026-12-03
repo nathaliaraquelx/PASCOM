@@ -59,6 +59,12 @@ document.addEventListener('DOMContentLoaded', () => {
           <h3>Categorias</h3>
           <div id="calLegenda"></div>
         </div>
+        <div class="cal-card" id="folha-paroquial">
+          <h3>Folha Paroquial</h3>
+          <div id="folhaParoquialWidget">
+            <p class="missas-empty">A Folha Paroquial desta semana ainda não foi publicada.</p>
+          </div>
+        </div>
       </aside>
 
       <div class="cal-main">
