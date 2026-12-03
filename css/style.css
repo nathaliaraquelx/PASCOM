@@ -851,6 +851,9 @@ ul { list-style: none; margin: 0; padding: 0; }
 .agenda-date .day { font-size: 1.5rem; font-weight: 800; font-family: var(--font-heading); }
 .agenda-date .month { font-size: 0.75rem; text-transform: uppercase; color: var(--gold-200); font-weight: 700; }
 
+/* Folha Paroquial: pequeno quadrado centrado, por baixo da agenda. */
+.agenda-folha-wrap { max-width: 240px; margin: 32px auto 0; }
+
 /* News */
 .news-grid {
   display: grid;
