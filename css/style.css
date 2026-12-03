@@ -586,14 +586,14 @@ ul { list-style: none; margin: 0; padding: 0; }
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.3rem;
-  color: var(--gold-900);
-  background: linear-gradient(160deg, var(--white), var(--gold-200));
+  overflow: hidden;
   border: 1px solid var(--gold-border);
+  box-shadow: var(--shadow);
 }
+.passo-rezar-icon img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .passo-rezar-title { font-family: var(--font-heading); font-weight: 700; color: var(--gold-900); }
 .passo-rezar-desc { font-size: 0.82rem; color: var(--text-muted); }
-.passo-rezar-link:hover .passo-rezar-icon { background: var(--gold-800); color: var(--white); }
+.passo-rezar-link:hover .passo-rezar-icon { border-color: var(--gold-800); }
 
 /* Arquivo da Folha Paroquial (folha-paroquial/index.html) */
 .folha-grid {
