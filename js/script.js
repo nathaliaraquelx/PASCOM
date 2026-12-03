@@ -251,6 +251,18 @@ document.addEventListener('DOMContentLoaded', () => {
   if (gospelDate) gospelDate.textContent = formatted;
   if (saintDate) saintDate.textContent = formatted;
 
+  /* ---------- Oração do Dia (Passo-a-Rezar) ----------
+     Liga sempre à página do dia de hoje nesse site externo
+     (passo-a-rezar.net/reprodutor/AAAA-MM-DD) — não precisa de
+     sincronismo, é só a data de hoje. */
+  const passoRezarLink = document.getElementById('passoRezarLink');
+  if (passoRezarLink) {
+    const yyyy = today.getFullYear();
+    const mm = String(today.getMonth() + 1).padStart(2, '0');
+    const dd = String(today.getDate()).padStart(2, '0');
+    passoRezarLink.href = `https://passo-a-rezar.net/reprodutor/${yyyy}-${mm}-${dd}`;
+  }
+
   /* ---------- Evangelho / Santo do dia: conteúdo automático ----------
      Lido de data/liturgia-hoje.json, gerado todos os dias por um GitHub
      Action (.github/workflows/liturgia-diaria.yml) a partir do feed da

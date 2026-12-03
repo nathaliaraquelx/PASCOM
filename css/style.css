@@ -532,7 +532,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* Evangelho do Dia + Folha Paroquial (cartão pequeno ao lado) */
 .evangelho-grid { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
 .evangelho-col-principal { flex: 1 1 420px; min-width: 0; }
-.evangelho-col-folha { flex: 0 1 240px; min-width: 0; }
+.evangelho-col-extras { flex: 0 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
 .folha-widget-kicker {
   text-align: center;
   font-weight: 700;
@@ -561,6 +561,39 @@ ul { list-style: none; margin: 0; padding: 0; }
 }
 .folha-widget-date { margin: 12px 0 6px; font-size: 0.82rem; }
 .folha-widget-archive { font-size: 0.85rem; font-weight: 600; }
+
+/* Oração do Dia (Passo-a-Rezar) — cartão pequeno ao lado do Evangelho */
+.passo-rezar-card {
+  background: var(--white);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+.passo-rezar-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+.passo-rezar-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: var(--gold-900);
+  background: linear-gradient(160deg, var(--white), var(--gold-200));
+  border: 1px solid var(--gold-border);
+}
+.passo-rezar-title { font-family: var(--font-heading); font-weight: 700; color: var(--gold-900); }
+.passo-rezar-desc { font-size: 0.82rem; color: var(--text-muted); }
+.passo-rezar-link:hover .passo-rezar-icon { background: var(--gold-800); color: var(--white); }
 
 /* Arquivo da Folha Paroquial (folha-paroquial/index.html) */
 .folha-grid {
@@ -1266,8 +1299,8 @@ ul { list-style: none; margin: 0; padding: 0; }
   }
   .missas-col-cartaz .section-title { justify-content: center; }
 
-  /* Folha Paroquial: a mesma centralização no telemóvel. */
-  .evangelho-col-folha {
+  /* Folha Paroquial / Oração do Dia: a mesma centralização no telemóvel. */
+  .evangelho-col-extras {
     width: 100%;
     max-width: 320px;
     margin: 0 auto;
