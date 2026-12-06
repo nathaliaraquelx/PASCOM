@@ -385,9 +385,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .patrono blockquote {
   margin: 18px 0;
   padding: 14px 20px;
-  border-left: 4px solid var(--gold-600);
   background: var(--gold-100);
-  border-radius: 0 10px 10px 0;
+  border-radius: 10px;
   font-style: italic;
   color: var(--gold-900);
   font-weight: 600;
