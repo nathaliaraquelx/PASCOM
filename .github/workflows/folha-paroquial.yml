@@ -12,7 +12,7 @@ permissions:
 env:
   # URL de publicação em CSV da Google Sheet "índice" da Folha Paroquial —
   # ver README.md, secção "Folha Paroquial (imagem semanal)".
-  FOLHA_PAROQUIAL_SHEET_CSV_URL: "SEU_CSV_URL_AQUI"
+  FOLHA_PAROQUIAL_SHEET_CSV_URL: "https://docs.google.com/spreadsheets/d/e/2PACX-1vT7-q6lWmV662Io3A4D0t6IyBS-nSJV5bgC2OOK4tWikmqabQmCXoaCYpWHe5A0JXpCYyECvGxdr8RY/pub?output=csv"
 
 jobs:
   publicar-folha-paroquial:
