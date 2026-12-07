@@ -20,7 +20,7 @@ const PASCOM_MISSAS_SEMANA = [
     "dia": "terca",
     "label": "Terça-feira",
     "imagens": [
-      "assets/img/missas-semana/terca-1.jpg"
+      "assets/img/missas-semana/terca-1.png"
     ]
   },
   {
