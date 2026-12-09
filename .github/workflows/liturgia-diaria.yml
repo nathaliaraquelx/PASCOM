@@ -8,7 +8,11 @@ on:
     # acertar uma hora exata, corre várias vezes até apanhar o momento
     # em que o feed já mudou de dia. Não faz mal correr sem haver
     # novidades — só comita quando o conteúdo muda mesmo.
-    - cron: "0 0,2,4,6,8,10 * * *"
+    # Ao minuto 15 (não ao minuto 0): os agendamentos do GitHub Actions
+    # são "best effort" e podem ser ignorados sob carga alta, que é
+    # maior mesmo ao minuto 0 de cada hora (todos os repositórios do
+    # GitHub agendam tarefas nesse instante).
+    - cron: "15 0,2,4,6,8,10 * * *"
   workflow_dispatch: {}
 
 permissions:
