@@ -2,17 +2,18 @@ name: Atualizar liturgia diária
 
 on:
   schedule:
-    # A cada 2 horas, durante a noite/madrugada (UTC). O feed da
-    # Evangelizo nem sempre atualiza para o dia novo à mesma hora, e o
-    # agendamento do GitHub também pode atrasar — em vez de tentar
-    # acertar uma hora exata, corre várias vezes até apanhar o momento
-    # em que o feed já mudou de dia. Não faz mal correr sem haver
+    # A cada 2 horas, o dia todo (UTC). O feed da Evangelizo nem sempre
+    # atualiza para o dia novo à mesma hora, e o agendamento do GitHub
+    # também pode atrasar ou falhar — em vez de tentar acertar uma hora
+    # exata, corre várias vezes ao longo do dia até apanhar o momento em
+    # que o feed já mudou de dia. Não faz mal correr sem haver
     # novidades — só comita quando o conteúdo muda mesmo.
-    # Ao minuto 15 (não ao minuto 0): os agendamentos do GitHub Actions
-    # são "best effort" e podem ser ignorados sob carga alta, que é
-    # maior mesmo ao minuto 0 de cada hora (todos os repositórios do
-    # GitHub agendam tarefas nesse instante).
-    - cron: "15 0,2,4,6,8,10 * * *"
+    # "*/2" (não uma lista de horas fixas, e não ao minuto 0): os
+    # agendamentos do GitHub Actions são "best effort" e podem ser
+    # ignorados sob carga alta (maior ao minuto 0); este formato é o
+    # mesmo já usado com sucesso pelos outros sincronismos deste
+    # repositório (galeria.yml, noticias.yml).
+    - cron: "15 */2 * * *"
   workflow_dispatch: {}
 
 permissions:
