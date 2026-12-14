@@ -10,14 +10,14 @@
 const PASCOM_GALERIA = [
   {
     "data": "2026-12-14",
-    "legenda": "5 comunidades, um só Cristo",
+    "legenda": "5 comunidades, um só Cristo. Fonte: S Tiago - Telma Fidalgo; Stos Mártires - Rita Pradinhos; Sé - Nathalia Fernandes; Catedral - Ana Rita Miranda; Cantarias - Arminda Pires.",
     "imagens": [
-      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-1.png",
-      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-2.png",
-      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-3.png",
-      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-4.png",
-      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-5.png",
-      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-6.png"
+      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-fonte-s-tiago-telma-fidalgo-stos-martires-rita-pradinhos-se-nathalia-fernandes-catedral-ana-rita-miranda-cantarias-arminda-pires-1.png",
+      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-fonte-s-tiago-telma-fidalgo-stos-martires-rita-pradinhos-se-nathalia-fernandes-catedral-ana-rita-miranda-cantarias-arminda-pires-2.png",
+      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-fonte-s-tiago-telma-fidalgo-stos-martires-rita-pradinhos-se-nathalia-fernandes-catedral-ana-rita-miranda-cantarias-arminda-pires-3.png",
+      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-fonte-s-tiago-telma-fidalgo-stos-martires-rita-pradinhos-se-nathalia-fernandes-catedral-ana-rita-miranda-cantarias-arminda-pires-4.png",
+      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-fonte-s-tiago-telma-fidalgo-stos-martires-rita-pradinhos-se-nathalia-fernandes-catedral-ana-rita-miranda-cantarias-arminda-pires-5.png",
+      "assets/img/galeria/2026-12-14-5-comunidades-um-so-cristo-fonte-s-tiago-telma-fidalgo-stos-martires-rita-pradinhos-se-nathalia-fernandes-catedral-ana-rita-miranda-cantarias-arminda-pires-6.png"
     ],
     "id": 1
   },
