@@ -3027,17 +3027,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 274,
-    "titulo": "Festa da Eucaristia (Primeira Comunhão)",
-    "data": "2027-05-27",
-    "horaInicio": "Todo o dia",
-    "horaFim": "",
-    "categoria": "catequese",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "Santos Mártires",
-    "cartaz": null
-  },
-  {
-    "id": 275,
     "titulo": "Missa e Procissão do Corpo de Deus",
     "data": "2027-05-27",
     "horaInicio": "Todo o dia",
@@ -3045,6 +3034,17 @@ const PASCOM_EVENTOS = [
     "categoria": "comunidade",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 275,
+    "titulo": "Festa da Eucaristia (Primeira Comunhão)",
+    "data": "2027-05-27",
+    "horaInicio": "Todo o dia",
+    "horaFim": "",
+    "categoria": "catequese",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "Santos Mártires",
     "cartaz": null
   },
   {
