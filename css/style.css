@@ -594,6 +594,18 @@ ul { list-style: none; margin: 0; padding: 0; }
 .passo-rezar-desc { font-size: 0.82rem; color: var(--text-muted); }
 .passo-rezar-link:hover .passo-rezar-icon { border-color: var(--gold-800); }
 
+/* Feed do Facebook — cartão pequeno ao lado do Evangelho */
+.facebook-feed-card {
+  width: 240px;
+  margin: 0 auto;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--gold-border);
+  background: var(--white);
+  line-height: 0;
+}
+
 /* Arquivo da Folha Paroquial (folha-paroquial/index.html) */
 .folha-grid {
   display: grid;
