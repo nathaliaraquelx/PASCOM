@@ -597,8 +597,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .passo-rezar-desc { font-size: 0.82rem; color: var(--text-muted); }
 .passo-rezar-link:hover .passo-rezar-icon { border-color: var(--gold-800); }
 
-/* Feed do Facebook — cartão discreto, do mesmo tamanho dos cartões de notícias */
-.noticias-facebook-feed { margin-top: 48px; text-align: center; }
+/* Feed do Facebook — cartão discreto na coluna lateral das Notícias */
 .facebook-feed-card {
   max-width: 100%;
   display: inline-block;
@@ -893,6 +892,14 @@ ul { list-style: none; margin: 0; padding: 0; }
 .news-link:hover { color: var(--gold-900); }
 .news-empty { color: var(--text-muted); grid-column: 1/-1; text-align: center; padding: 20px; }
 .news-ver-todas { text-align: center; margin-top: 32px; }
+
+/* Notícias + Facebook lado a lado */
+.noticias-grid-wrap { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
+.noticias-col-principal { flex: 1 1 600px; min-width: 0; }
+.noticias-col-facebook { flex: 0 1 380px; min-width: 0; text-align: center; }
+@media (min-width: 781px) {
+  .noticias-col-principal .news-grid { grid-template-columns: repeat(2, 1fr); }
+}
 
 /* Article page (secção Notícias, artigo completo) */
 .article-header { padding: 44px 0 30px; }
@@ -1331,4 +1338,12 @@ ul { list-style: none; margin: 0; padding: 0; }
      cabe), trocada por CSS — ambas ficam no HTML, só uma é mostrada. */
   .facebook-feed-desktop { display: none; }
   .facebook-feed-mobile { display: inline-block; }
+
+  /* Notícias: no telemóvel o Facebook vem depois da grelha de notícias,
+     centrado (fica ao lado, no desktop). */
+  .noticias-col-facebook {
+    width: 100%;
+    max-width: 320px;
+    margin: 32px auto 0;
+  }
 }
