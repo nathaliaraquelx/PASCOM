@@ -609,6 +609,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   background: var(--white);
   line-height: 0;
 }
+.facebook-feed-mobile { display: none; }
 
 /* Arquivo da Folha Paroquial (folha-paroquial/index.html) */
 .folha-grid {
@@ -1325,4 +1326,9 @@ ul { list-style: none; margin: 0; padding: 0; }
     max-width: 320px;
     margin: 0 auto;
   }
+
+  /* Feed do Facebook: versão mais estreita no telemóvel (a larga não
+     cabe), trocada por CSS — ambas ficam no HTML, só uma é mostrada. */
+  .facebook-feed-desktop { display: none; }
+  .facebook-feed-mobile { display: inline-block; }
 }
