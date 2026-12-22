@@ -532,7 +532,9 @@ ul { list-style: none; margin: 0; padding: 0; }
 .evangelho-grid { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
 .evangelho-col-principal { flex: 1 1 420px; min-width: 0; }
 .evangelho-col-extras { flex: 0 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
-.santo-do-dia-wrap { margin-top: 40px; }
+.santo-widget-card { padding: 20px 16px; }
+.santo-widget-card .daily-date { font-size: 0.85rem; padding: 6px 14px; }
+.santo-widget-card .daily-placeholder { font-size: 0.9rem; }
 .folha-widget-kicker {
   text-align: center;
   font-weight: 700;
