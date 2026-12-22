@@ -160,6 +160,47 @@ de vez, apague os ficheiros à mão.
 
 Está sujeita à mesma limitação de *branch* principal descrita acima para o Evangelho/Santo do dia.
 
+## Instagram (grid de publicações)
+
+Ao lado do feed do Facebook, na secção *Notícias*, há um pequeno grid com as publicações mais
+recentes do Instagram da paróquia (`@paroquiasaojoaobaptista.bgc`). Ao contrário do Facebook (que
+usa um "plugin" público, sem precisar de credenciais), o Instagram só permite obter as publicações
+de uma conta através da **Instagram Graph API**, que exige autenticação. Um GitHub Action
+(`.github/workflows/instagram-feed.yml`) chama essa API a cada 3 horas e gera `js/instagram.js`.
+
+### Configuração inicial (uma vez)
+
+Isto exige alguns passos no Meta for Developers, feitos com o login do Facebook/Instagram da
+paróquia (não é algo que o assistente consiga fazer por vós — precisa do vosso login):
+
+1. A conta do Instagram tem de ser **profissional** (Empresa ou Criador de conteúdo) — em
+   **Definições → Conta → Mudar para conta profissional**, se ainda não for.
+2. Essa conta tem de estar **ligada a uma Página de Facebook** (a mesma página já usada no feed do
+   Facebook serve) — em **Definições → Conta → Partilhar noutras apps → Facebook**, ou nas
+   definições da própria Página de Facebook, em "Contas ligadas".
+3. Crie uma app em [developers.facebook.com](https://developers.facebook.com/) → **Minhas Apps →
+   Criar App** → tipo "Nenhum"/"Other" → dê um nome (ex.: "Site da Paróquia"). Dentro da app,
+   adicione o produto **Instagram Graph API**.
+4. Vá a [Graph API Explorer](https://developers.facebook.com/tools/explorer/), escolha a app
+   criada, e gere um **Token de Acesso de Utilizador** com as permissões `instagram_basic`,
+   `pages_show_list` e `pages_read_engagement`.
+5. Troque esse token por um de **longa duração** (válido ~60 dias) — faça um pedido GET a:
+   `https://graph.facebook.com/v21.0/oauth/access_token?grant_type=fb_exchange_token&client_id=SEU_APP_ID&client_secret=SEU_APP_SECRET&fb_exchange_token=SEU_TOKEN_CURTO`
+   (o ID e o *secret* da app estão em **Definições → Básico** da app).
+6. Descubra o ID da conta profissional do Instagram: `https://graph.facebook.com/v21.0/me/accounts?access_token=SEU_TOKEN_LONGO`
+   para listar as Páginas de Facebook e os seus IDs, e depois
+   `https://graph.facebook.com/v21.0/SEU_PAGE_ID?fields=instagram_business_account&access_token=SEU_TOKEN_LONGO`
+   para obter o `instagram_business_account.id` — esse é o `INSTAGRAM_USER_ID`.
+7. No GitHub, vá a **Settings → Secrets and variables → Actions** deste repositório e crie dois
+   *secrets*: `INSTAGRAM_ACCESS_TOKEN` (o token de longa duração) e `INSTAGRAM_USER_ID` (o ID obtido
+   no passo anterior). Não há nada a mudar no código — o Action já está pronto, só precisa destes
+   dois *secrets*.
+
+**Nota sobre a validade do token:** o token de longa duração expira ao fim de ~60 dias. Repita o
+passo 5 antes disso (cada pedido bem-sucedido dá mais 60 dias) e atualize o *secret*
+`INSTAGRAM_ACCESS_TOKEN` no GitHub. Se o token expirar, o grid do Instagram simplesmente deixa de
+atualizar (mantém as últimas publicações obtidas) até o *secret* ser renovado — não parte o site.
+
 ## Missas da Semana (cartazes por dia)
 
 Na secção *Horário das Missas*, ao lado do quadro de horários em texto, há um pequeno slideshow

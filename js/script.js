@@ -338,6 +338,32 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ---------- Grid do Instagram (mini, ao lado do Facebook, nas Notícias) ----------
+     As publicações vêm de js/instagram.js (PASCOM_INSTAGRAM), gerado por
+     um GitHub Action (.github/workflows/instagram-feed.yml) a partir da
+     Instagram Graph API. Se ainda não houver publicações (conta por
+     configurar, ver README.md), mantém-se a mensagem placeholder do HTML. */
+  const instagramGrid = document.getElementById('instagramGrid');
+  const publicacoesInstagram = (typeof PASCOM_INSTAGRAM !== 'undefined') ? PASCOM_INSTAGRAM : [];
+
+  if (instagramGrid && publicacoesInstagram.length > 0) {
+    instagramGrid.innerHTML = '';
+    publicacoesInstagram.forEach((post) => {
+      const tile = document.createElement('a');
+      tile.className = 'instagram-tile';
+      tile.href = post.permalink || 'https://www.instagram.com/paroquiasaojoaobaptista.bgc/';
+      tile.target = '_blank';
+      tile.rel = 'noopener';
+      tile.setAttribute('aria-label', post.legenda || 'Ver publicação no Instagram');
+      const icone = post.video ? 'fa-solid fa-play' : (post.carrossel ? 'fa-regular fa-images' : '');
+      tile.innerHTML = `
+        <img src="${post.imagem}" alt="${(post.legenda || '').replace(/"/g, '&quot;')}" loading="lazy">
+        ${icone ? `<span class="instagram-tile-badge"><i class="${icone}"></i></span>` : ''}
+      `;
+      instagramGrid.appendChild(tile);
+    });
+  }
+
   const lightbox = document.getElementById('lightbox');
   const lightboxContent = document.getElementById('lightboxContent');
   let currentPostIndex = 0;
