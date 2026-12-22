@@ -156,7 +156,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   configurarCarrossel('groupsTrack', 'groupsPrev', 'groupsNext');
-  configurarCarrossel('confissoesTrack', 'confissoesPrev', 'confissoesNext');
 
   /* ---------- Missas da Semana (cartaz por dia, slideshow) ----------
      Os cartazes vêm de js/missas-semana.js (PASCOM_MISSAS_SEMANA), gerado
