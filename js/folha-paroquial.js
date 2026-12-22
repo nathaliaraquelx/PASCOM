@@ -9,6 +9,10 @@
 
 const PASCOM_FOLHA_PAROQUIAL = [
   {
+    "data": "2026-12-20",
+    "imagem": "assets/img/folha-paroquial/2026-12-20-1.png"
+  },
+  {
     "data": "2026-12-13",
     "imagem": "assets/img/folha-paroquial/2026-12-13-1.png"
   },
