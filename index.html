@@ -499,32 +499,35 @@
   <div class="container">
     <p class="section-kicker">Fique a par</p>
     <h2 class="section-title"><i class="fa-solid fa-newspaper icon-title"></i> Notícias</h2>
-    <!-- NOTICIAS:AUTO:INICIO -->
-    <!--
-      Gerado automaticamente por .github/workflows/noticias.yml a partir
-      da Google Sheet "índice" de notícias (ver README.md, secção
-      "Notícias (artigos completos)"). Esta mensagem fica visível até
-      haver pelo menos um artigo publicado, sendo substituída
-      automaticamente a partir daí.
-    -->
-    <div class="news-grid">
-      <p class="news-empty">Ainda não há notícias publicadas. Volte em breve.</p>
-    </div>
-    <!-- NOTICIAS:AUTO:FIM -->
-
-    <div class="noticias-facebook-feed">
-      <p class="section-kicker">Também no Facebook</p>
-      <div class="facebook-feed-card facebook-feed-desktop">
-        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665807246&amp;tabs=timeline&amp;width=380&amp;height=480&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=true&amp;show_facepile=false"
-          width="380" height="480" style="border:none; overflow:hidden; display:block; max-width:100%" scrolling="auto" frameborder="0"
-          allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-          loading="lazy" title="Publicações recentes no Facebook da paróquia"></iframe>
+    <div class="noticias-grid-wrap">
+      <div class="noticias-col-principal">
+        <!-- NOTICIAS:AUTO:INICIO -->
+        <!--
+          Gerado automaticamente por .github/workflows/noticias.yml a partir
+          da Google Sheet "índice" de notícias (ver README.md, secção
+          "Notícias (artigos completos)"). Esta mensagem fica visível até
+          haver pelo menos um artigo publicado, sendo substituída
+          automaticamente a partir daí.
+        -->
+        <div class="news-grid">
+          <p class="news-empty">Ainda não há notícias publicadas. Volte em breve.</p>
+        </div>
+        <!-- NOTICIAS:AUTO:FIM -->
       </div>
-      <div class="facebook-feed-card facebook-feed-mobile">
-        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665807246&amp;tabs=timeline&amp;width=320&amp;height=420&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=true&amp;show_facepile=false"
-          width="320" height="420" style="border:none; overflow:hidden; display:block; max-width:100%" scrolling="auto" frameborder="0"
-          allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
-          loading="lazy" title="Publicações recentes no Facebook da paróquia"></iframe>
+      <div class="noticias-col-facebook">
+        <p class="section-kicker">Também no Facebook</p>
+        <div class="facebook-feed-card facebook-feed-desktop">
+          <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665807246&amp;tabs=timeline&amp;width=380&amp;height=480&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=true&amp;show_facepile=false"
+            width="380" height="480" style="border:none; overflow:hidden; display:block; max-width:100%" scrolling="auto" frameborder="0"
+            allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            loading="lazy" title="Publicações recentes no Facebook da paróquia"></iframe>
+        </div>
+        <div class="facebook-feed-card facebook-feed-mobile">
+          <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61593665807246&amp;tabs=timeline&amp;width=320&amp;height=420&amp;small_header=true&amp;adapt_container_width=true&amp;hide_cover=true&amp;show_facepile=false"
+            width="320" height="420" style="border:none; overflow:hidden; display:block; max-width:100%" scrolling="auto" frameborder="0"
+            allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            loading="lazy" title="Publicações recentes no Facebook da paróquia"></iframe>
+        </div>
       </div>
     </div>
   </div>
