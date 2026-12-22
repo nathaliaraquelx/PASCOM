@@ -531,7 +531,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 /* Evangelho do Dia + Folha Paroquial (cartão pequeno ao lado) */
 .evangelho-grid { display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; }
 .evangelho-col-principal { flex: 1 1 420px; min-width: 0; }
-.evangelho-col-extras { flex: 0 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.evangelho-col-extras { flex: 0 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
 .santo-do-dia-wrap { margin-top: 40px; }
 .folha-widget-kicker {
   text-align: center;
@@ -595,10 +595,11 @@ ul { list-style: none; margin: 0; padding: 0; }
 .passo-rezar-desc { font-size: 0.82rem; color: var(--text-muted); }
 .passo-rezar-link:hover .passo-rezar-icon { border-color: var(--gold-800); }
 
-/* Feed do Facebook — cartão pequeno ao lado do Evangelho */
-.facebook-feed-card {
-  width: 280px;
-  margin: 0 auto;
+/* Feed do Facebook — bloco grande na secção de Notícias */
+.noticias-facebook-feed { margin-top: 48px; text-align: center; }
+.facebook-feed-wide {
+  max-width: 100%;
+  display: inline-block;
   border-radius: var(--radius);
   overflow: hidden;
   box-shadow: var(--shadow);
