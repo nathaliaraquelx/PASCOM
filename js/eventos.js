@@ -2895,17 +2895,6 @@ const PASCOM_EVENTOS = [
   },
   {
     "id": 262,
-    "titulo": "Festa da Eucaristia (Primeira Comunhão)",
-    "data": "2027-05-27",
-    "horaInicio": "Todo o dia",
-    "horaFim": "",
-    "categoria": "catequese",
-    "local": "Paróquia de São João Baptista",
-    "descricao": "Santos Mártires",
-    "cartaz": null
-  },
-  {
-    "id": 263,
     "titulo": "Missa e Procissão do Corpo de Deus",
     "data": "2027-05-27",
     "horaInicio": "Todo o dia",
@@ -2913,6 +2902,17 @@ const PASCOM_EVENTOS = [
     "categoria": "comunidade",
     "local": "Paróquia de São João Baptista",
     "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 263,
+    "titulo": "Festa da Eucaristia (Primeira Comunhão)",
+    "data": "2027-05-27",
+    "horaInicio": "Todo o dia",
+    "horaFim": "",
+    "categoria": "catequese",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "Santos Mártires",
     "cartaz": null
   },
   {
@@ -6653,6 +6653,28 @@ const PASCOM_EVENTOS = [
     "categoria": "liturgico",
     "local": "Paróquia de São João Baptista",
     "descricao": "Missa na Igreja da Sé às 17h40 seguida de Adoração ao Santíssimo e Confissões",
+    "cartaz": null
+  },
+  {
+    "id": 604,
+    "titulo": "Missa na Igreja dos Santos Mártires",
+    "data": "2027-12-28",
+    "horaInicio": "09:00",
+    "horaFim": "09:30",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
+    "cartaz": null
+  },
+  {
+    "id": 605,
+    "titulo": "Missa na Igreja da Sé",
+    "data": "2027-12-28",
+    "horaInicio": "17:40",
+    "horaFim": "18:10",
+    "categoria": "liturgico",
+    "local": "Paróquia de São João Baptista",
+    "descricao": "",
     "cartaz": null
   }
 ];
